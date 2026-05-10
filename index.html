@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LuxeAura | Luxury Jewelry</title>
+
+  <!-- FONT AWESOME -->
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- =========================
+          NAVBAR
+  ========================== -->
+
+  <header>
+
+    <nav class="navbar">
+
+      <div class="logo">
+        LuxeAura
+      </div>
+
+      <ul class="nav-links">
+
+        <li>
+          <a href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#collections">
+            Collections
+          </a>
+        </li>
+
+        <li>
+          <a href="about.html">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="cart.html">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+          </a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- =========================
+          HERO SECTION
+  ========================== -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <span class="hero-tag">
+        Luxury Jewelry Collection
+      </span>
+
+      <h1>
+        Elegance Crafted In Gold & Diamonds
+      </h1>
+
+      <p>
+        Discover handcrafted luxury jewelry designed with timeless beauty,
+        premium diamonds, and royal sophistication.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#collections">
+
+          <button>
+            Shop Now
+          </button>
+
+        </a>
+
+        <a href="about.html">
+
+          <button class="outline-btn">
+            Learn More
+          </button>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+          FEATURES
+  ========================== -->
+
+  <section class="features">
+
+    <div class="feature-box">
+
+      <i class="fa-solid fa-gem"></i>
+
+      <h3>
+        Certified Jewelry
+      </h3>
+
+      <p>
+        Premium certified diamonds crafted with elegance and luxury.
+      </p>
+
+    </div>
+
+    <div class="feature-box">
+
+      <i class="fa-solid fa-truck"></i>
+
+      <h3>
+        Free Shipping
+      </h3>
+
+      <p>
+        Fast worldwide shipping with luxury packaging.
+      </p>
+
+    </div>
+
+    <div class="feature-box">
+
+      <i class="fa-solid fa-shield"></i>
+
+      <h3>
+        Lifetime Warranty
+      </h3>
+
+      <p>
+        Trusted premium craftsmanship and guaranteed quality.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+          COLLECTION SECTION
+  ========================== -->
+
+  <section class="collections" id="collections">
+
+    <div class="section-title">
+
+      <span>
+        Premium Collections
+      </span>
+
+      <h2>
+        Explore Luxury Jewelry
+      </h2>
+
+    </div>
+
+    <div class="collection-grid">
+
+      <!-- PRODUCT 1 -->
+
+      <div class="collection-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1400"
+          alt="Diamond Ring">
+
+        <div class="collection-overlay">
+
+          <h3>
+            Diamond Rings
+          </h3>
+
+          <div class="collection-buttons">
+
+            <!-- DETAILS -->
+
+            <a
+              href="product.html?name=Royal Diamond Ring&price=1299&image=https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1400&desc=Luxury handcrafted diamond ring with premium certified stones and 18K gold finish.">
+
+              <button>
+                View Details
+              </button>
+
+            </a>
+
+            <!-- ADD TO CART -->
+
+            <button
+              onclick="addToCart('Royal Diamond Ring',1299,'https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1400')">
+
+              Add To Cart
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 2 -->
+
+      <div class="collection-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1400"
+          alt="Luxury Necklace">
+
+        <div class="collection-overlay">
+
+          <h3>
+            Luxury Necklaces
+          </h3>
+
+          <div class="collection-buttons">
+
+            <a
+              href="product.html?name=Diamond Necklace&price=1899&image=https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1400&desc=Elegant luxury necklace crafted with premium diamonds and royal finish.">
+
+              <button>
+                View Details
+              </button>
+
+            </a>
+
+            <button
+              onclick="addToCart('Diamond Necklace',1899,'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1400')">
+
+              Add To Cart
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 3 -->
+
+      <div class="collection-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1400"
+          alt="Bracelet">
+
+        <div class="collection-overlay">
+
+          <h3>
+            Royal Bracelets
+          </h3>
+
+          <div class="collection-buttons">
+
+            <a
+              href="product.html?name=Royal Bracelet&price=999&image=https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1400&desc=Premium bracelet with handcrafted royal pearl finish.">
+
+              <button>
+                View Details
+              </button>
+
+            </a>
+
+            <button
+              onclick="addToCart('Royal Bracelet',999,'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1400')">
+
+              Add To Cart
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 4 -->
+
+      <div class="collection-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=1400"
+          alt="Earrings">
+
+        <div class="collection-overlay">
+
+          <h3>
+            Elegant Earrings
+          </h3>
+
+          <div class="collection-buttons">
+
+            <a
+              href="product.html?name=Elegant Earrings&price=799&image=https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=1400&desc=Luxury earrings designed with premium gold and diamond finish.">
+
+              <button>
+                View Details
+              </button>
+
+            </a>
+
+            <button
+              onclick="addToCart('Elegant Earrings',799,'https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=1400')">
+
+              Add To Cart
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+          CONTACT SECTION
+  ========================== -->
+
+  <section class="contact">
+
+    <div class="section-title">
+
+      <span>
+        Contact Us
+      </span>
+
+      <h2>
+        Get In Touch
+      </h2>
+
+    </div>
+
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="6" placeholder="Your Message"></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- =========================
+          FOOTER
+  ========================== -->
+
+  <footer>
+
+    <div class="footer-content">
+
+      <h2>
+        LuxeAura
+      </h2>
+
+      <p>
+        Luxury Jewelry Crafted With Elegance & Sophistication.
+      </p>
+
+      <div class="social-icons">
+
+        <i class="fa-brands fa-facebook"></i>
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-twitter"></i>
+
+        <i class="fa-brands fa-linkedin"></i>
+
+      </div>
+
+      <span>
+        © 2026 LuxeAura Jewelry. All Rights Reserved.
+      </span>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
